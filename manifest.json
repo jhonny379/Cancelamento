@@ -1,0 +1,16 @@
+{
+  "name": "Itaú - Cadastro",
+  "short_name": "Itaú",
+  "icons": [
+    {
+      "src": "logo-original.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#341CA4"
+}
